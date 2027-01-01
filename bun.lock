@@ -5,7 +5,7 @@
     "": {
       "name": "dalvallana",
       "dependencies": {
-        "@fontsource-variable/eb-garamond": "^5.3.1",
+        "@fontsource-variable/eb-garamond": "^6.0.1",
         "@fontsource-variable/work-sans": "^5.3.1",
         "@tanstack/react-query": "^5.108.9",
         "@tanstack/react-router": "^1.171.0",
@@ -175,7 +175,7 @@
 
     "@esbuild/win32-x64": ["@esbuild/win32-x64@0.25.12", "", { "os": "win32", "cpu": "x64" }, "sha512-alJC0uCZpTFrSL0CCDjcgleBXPnCrEAhTBILpeAp7M/OFgoqtAetfBzX0xM00MUsVVPpVjlPuMbREqnZCXaTnA=="],
 
-    "@fontsource-variable/eb-garamond": ["@fontsource-variable/eb-garamond@5.3.1", "", {}, "sha512-OY6UVQUBqX74jfIQaqS2uIYBEd7Qu1nubjHhh8nuZsXrYDNZYwd3yrXCue2t/0P79RgEDZkPGHLYjOmeaU2BRA=="],
+    "@fontsource-variable/eb-garamond": ["@fontsource-variable/eb-garamond@6.0.1", "", {}, "sha512-jmKEWk932tM52jyWAQGac0qsMrv6vAqNKAbPYi9N3gTGbd7u63MzBMzx6xrwiL9z6SFrjML23rdnxY0rbHggxA=="],
 
     "@fontsource-variable/work-sans": ["@fontsource-variable/work-sans@5.3.1", "", {}, "sha512-ay4oQBEKhSsNNqWHULyZbhRRuhLAHypibz/sKpCLN9gGM9x4zWCsbx59FUlQ60aqI+VrSwGabEJXxPZ67btXyQ=="],
 
